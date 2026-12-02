@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Login | Barbearia da Esquina</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="entrada">
+  <aside class="entrada-foto">
+    <img src="assets/estudio.jpg" alt="Barbeiro atendendo um cliente no estúdio">
+  </aside>
+  <main class="entrada-painel">
+    <form id="login" method="post">
+      <a class="marca" href="index.html">Barbearia <span>da Esquina</span></a>
+      <h1>Bem-vindo à Esquina.</h1>
+      <p>Entre para conhecer os serviços e experimentar o agendamento.</p>
+      <label for="usuario">Usuário</label>
+      <input id="usuario" name="usuario" autocomplete="username" required>
+      <label for="senha">Senha</label>
+      <div class="linha-senha">
+        <input id="senha" name="senha" type="password" autocomplete="current-password" required>
+        <button type="button" id="mostrar-senha" class="secundario" aria-controls="senha">Mostrar</button>
+      </div>
+      <p id="erro" class="mensagem erro" role="alert"></p>
+      <button type="submit" class="principal">Entrar</button>
+      <p class="demo">Conta de teste<br>Usuário <strong>cliente</strong> · Senha <strong>123456</strong></p>
+      <noscript>Ative o JavaScript para usar o login da atividade.</noscript>
+    </form>
+  </main>
+</body>
+</html>

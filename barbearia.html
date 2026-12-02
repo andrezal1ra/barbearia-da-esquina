@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Barbearia da Esquina</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <noscript>Ative o JavaScript e <a href="index.html">volte ao login</a>.</noscript>
+  <div id="area-cliente" hidden>
+    <header class="cabecalho">
+      <div class="largura navegacao">
+        <a class="marca" href="#inicio">Barbearia <span>da Esquina</span></a>
+        <nav aria-label="Navegação principal">
+          <a href="#sobre">Sobre</a>
+          <a href="#servicos">Serviços</a>
+          <a href="#beneficios">Benefícios</a>
+          <a href="#agendamento">Agendamento</a>
+          <a class="sair" id="sair" href="index.html">Sair</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section id="inicio" class="hero largura">
+        <div>
+          <h1>Um bom corte muda o dia.</h1>
+          <p>Na Barbearia da Esquina, cada atendimento começa com uma conversa sobre o corte que você quer.</p>
+          <a class="principal" href="#agendamento">Agendar um horário</a>
+        </div>
+        <img src="assets/estudio.jpg" width="358" height="239" alt="Barbeiro fazendo um corte em um cliente">
+      </section>
+      <div class="faixa">
+        <section id="sobre" class="largura sobre">
+          <img src="assets/corte.jpg" width="97" height="65" alt="Barbeiro aparando a lateral do cabelo de um cliente">
+          <div>
+            <h2>Sobre a Barbearia</h2>
+            <p>A Barbearia da Esquina é um espaço de bairro para quem quer manter o visual em dia ou experimentar um estilo novo.</p>
+            <p class="missao"><strong>Nossa missão</strong><br>Valorizar a autoestima de cada cliente com um atendimento atencioso e um corte feito com cuidado.</p>
+            <details>
+              <summary>Trabalhe conosco</summary>
+              <p>A Barbearia da Esquina é fictícia e esta atividade acadêmica simula o site de uma barbearia.</p>
+            </details>
+          </div>
+        </section>
+      </div>
+      <section id="servicos" class="largura">
+        <h2>Serviços</h2>
+        <div class="servicos">
+          <article><h3>Corte de cabelo</h3><p>Da tesoura ao degradê, com acabamento e finalização.</p><a href="#agendamento" data-servico="corte">Agendar corte</a></article>
+          <article><h3>Barba</h3><p>Aparo e definição do contorno de acordo com o seu estilo.</p><a href="#agendamento" data-servico="barba">Agendar barba</a></article>
+          <article><h3>Corte e barba</h3><p>Os dois serviços na mesma visita.</p><a href="#agendamento" data-servico="combo">Agendar corte e barba</a></article>
+        </div>
+      </section>
+      <div class="faixa">
+        <section id="beneficios" class="largura">
+          <h2>Benefícios</h2>
+          <ul class="beneficios">
+            <li>Atendimento personalizado</li>
+            <li>Ambiente acolhedor</li>
+            <li>Localização de fácil acesso</li>
+            <li>Profissionais qualificados</li>
+          </ul>
+        </section>
+      </div>
+      <section id="agendamento" class="largura agendamento">
+        <div><h2>Agende uma visita</h2><p>Escolha o serviço e a data para testar o agendamento demonstrativo.</p></div>
+        <form id="form-agendamento">
+          <label for="nome">Nome</label>
+          <input id="nome" name="nome" autocomplete="name" required>
+          <label for="servico">Serviço</label>
+          <select id="servico" name="servico" required>
+            <option value="">Selecione</option>
+            <option value="corte">Corte de cabelo</option>
+            <option value="barba">Barba</option>
+            <option value="combo">Corte e barba</option>
+          </select>
+          <label for="data">Data</label>
+          <input id="data" name="data" type="date" required>
+          <button class="principal" type="submit">Solicitar agendamento</button>
+          <p id="resultado" class="mensagem" role="status"></p>
+        </form>
+      </section>
+    </main>
+    <footer class="largura">Barbearia da Esquina · Atividade acadêmica</footer>
+  </div>
+</body>
+</html>
